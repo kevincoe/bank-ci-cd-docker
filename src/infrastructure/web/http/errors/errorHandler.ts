@@ -23,7 +23,7 @@ export function errorHandler(error: FastifyError, _req: FastifyRequest, reply: F
     return reply.status(422).send({ error: error.name, message: error.message });
   }
 
-  const statusCode = (error as any).statusCode ?? 500;
+  const statusCode = (error as unknown as { statusCode?: number }).statusCode ?? 500;
   const message = statusCode >= 500 ? 'Internal Server Error' : error.message;
   return reply.status(statusCode).send({ error: 'Error', message });
 }

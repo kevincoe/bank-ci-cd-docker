@@ -1,8 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import type { CustomerRepository } from '../../../domain/customers/CustomerRepository.js';
 import { Customer } from '../../../domain/customers/Customer.js';
-import { Result, err, ok } from '../../../shared/result/Result.js';
-import { DomainError, ValidationError } from '../../../shared/errors/DomainError.js';
+import type { Result } from '../../../shared/result/Result.js';
+import { err, ok } from '../../../shared/result/Result.js';
+import type { DomainError } from '../../../shared/errors/DomainError.js';
+import { ValidationError } from '../../../shared/errors/DomainError.js';
 
 export interface CreateCustomerInput {
   name: string;

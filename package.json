@@ -11,7 +11,7 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server.js",
-    "lint": "eslint .",
+    "lint": "eslint . --ext .ts,.tsx,.js,.cjs,.mjs",
     "test": "vitest run",
     "test:watch": "vitest"
   },

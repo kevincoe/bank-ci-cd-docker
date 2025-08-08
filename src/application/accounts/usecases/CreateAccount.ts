@@ -1,8 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import type { AccountRepository } from '../../../domain/accounts/AccountRepository.js';
 import { Account } from '../../../domain/accounts/Account.js';
-import { Result, err, ok } from '../../../shared/result/Result.js';
-import { DomainError, NotFoundError } from '../../../shared/errors/DomainError.js';
+import type { Result } from '../../../shared/result/Result.js';
+import { err, ok } from '../../../shared/result/Result.js';
+import type { DomainError } from '../../../shared/errors/DomainError.js';
+import { NotFoundError } from '../../../shared/errors/DomainError.js';
 import type { CustomerRepository } from '../../../domain/customers/CustomerRepository.js';
 
 export interface CreateAccountInput {

@@ -1,5 +1,7 @@
-import { DomainError, ValidationError } from '../../shared/errors/DomainError.js';
-import { Result, err, ok } from '../../shared/result/Result.js';
+import type { DomainError } from '../../shared/errors/DomainError.js';
+import { ValidationError } from '../../shared/errors/DomainError.js';
+import type { Result } from '../../shared/result/Result.js';
+import { err, ok } from '../../shared/result/Result.js';
 
 export interface CustomerProps {
   id: string;
