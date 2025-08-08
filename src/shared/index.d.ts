@@ -1,0 +1,1 @@
+// Placeholder for shared type declarations if needed in the future.
